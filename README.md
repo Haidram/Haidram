@@ -1,5 +1,3 @@
-![](https://github.com/Haidram/Haidram/blob/main/gihub_dp.png)
-
 ### Hi there 👋
 
 - 🔭 I’m currently working in Quantsapp as a Python Developer
