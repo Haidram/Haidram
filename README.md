@@ -21,7 +21,7 @@
 - **Core stack:** Python, Flask, REST APIs, AWS (Lambda, EC2, DynamoDB, SQS), RabbitMQ, Docker, MySQL
 - **Strengths:** API design, event-driven and distributed systems, performance optimisation, data structures and algorithms
 - **Education:** Dual Degree (B.Tech + M.Tech), IIT Kharagpur, 2018 – 2023
-- **Competitive programming:** 5★ CodeChef (max 2175) · Codeforces Specialist (max 1516) · Meta Hacker Cup 2022 Round 2
+- **Competitive programming:** 5★ CodeChef (max 2175) · Codeforces Specialist (max 1516) · [Meta Hacker Cup 2022 Round 2](https://www.facebook.com/codingcompetitions/hacker-cup/2022/certificate/809885177119093)
 
 ## About me
 
@@ -119,7 +119,7 @@ Desktop app that predicts age and gender from a photo using a Keras model traine
 | [CodeChef](https://www.codechef.com/users/haidram) | **5★** · max rating 2175 |
 | [Codeforces](https://codeforces.com/profile/HaidRam) | **Specialist** (max rating 1516) · 890+ problems solved |
 | [LeetCode](https://leetcode.com/u/siddiqui_saahab/) | 890+ problems solved · contest rating 1,673 (top 17%) |
-| Meta Hacker Cup | Round 2, 2022 |
+| Meta Hacker Cup | Round 2, 2022 · [certificate](https://www.facebook.com/codingcompetitions/hacker-cup/2022/certificate/809885177119093) |
 | JEE Advanced 2018 | 99.09 percentile |
 
 ## Education
@@ -129,10 +129,10 @@ Desktop app that predicts age and gender from a photo using a Keras model traine
 
 ## Certifications
 
-- Machine Learning — Stanford University (Coursera)
-- Algorithms: Divide & Conquer, Sorting & Searching — Stanford University (Coursera)
-- Web Development — University of California, Davis (Coursera)
-- Git & GitHub — Google (Coursera)
+- [Machine Learning](https://www.coursera.org/account/accomplishments/certificate/A4P9YEM5HJ4G) — Stanford University (Coursera)
+- [Algorithms: Divide & Conquer, Sorting & Searching](https://www.coursera.org/account/accomplishments/certificate/LCUJZ8VKP5UP) — Stanford University (Coursera)
+- [Web Development](https://www.coursera.org/account/accomplishments/certificate/LV3QFCB3CUHW) — University of California, Davis (Coursera)
+- [Git & GitHub](https://www.coursera.org/account/accomplishments/certificate/J786GU8VZHN8) — Google (Coursera)
 
 ## Contact
 
